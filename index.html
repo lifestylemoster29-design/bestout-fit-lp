@@ -132,16 +132,16 @@
   a{color:inherit}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
   .topbar{height:6px;background:var(--accent)}
-  .brand-bar{display:flex;align-items:center;margin-bottom:34px}
+  .brand-bar{display:flex;align-items:center;margin-bottom:20px}
   .logo-card{
-    background:#fff;border-radius:14px;padding:10px 18px;
+    background:#fff;border-radius:14px;padding:8px 14px;
     box-shadow:0 8px 24px rgba(0,0,0,.28);
   }
-  .logo-card img{width:196px;height:auto}
+  .logo-card img{width:150px;height:auto}
 
   /* ---------- hero ---------- */
-  .hero{padding:44px 0 56px}
-  .hero-grid{display:grid;gap:32px}
+  .hero{padding:32px 0 44px}
+  .hero-grid{display:grid;gap:24px}
   .badge{
     display:inline-block;background:var(--accent);color:var(--accent-ink);
     font-weight:700;font-size:.92rem;padding:6px 18px;border-radius:999px;
@@ -163,8 +163,9 @@
   }
   .btn:active{transform:translateY(1px)}
   .btn-note{color:var(--muted);font-size:.88rem;text-align:center;margin:0}
-  .hero-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
-  .hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:1000/680}
+  .hero-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);width:100%;max-width:560px;margin-inline:auto}
+  .hero-photo img{width:100%;height:100%;max-height:46svh;object-fit:cover;aspect-ratio:16/10}
+  .hero-photo + .photo-credit{max-width:560px;margin-inline:auto}
   .photo-credit{color:#7d8aa3;font-size:.75rem;text-align:right;margin:8px 2px 0}
   .hero-points{display:grid;gap:10px;margin-top:26px;padding:0;list-style:none}
   .hero-points li{
@@ -221,8 +222,9 @@
   }
   .steps h3{margin:8px 0 0;font-size:1.18rem;font-weight:900}
   .steps p{margin:6px 0 0;color:var(--muted);font-size:.97rem}
-  .trial-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);align-self:start}
-  .trial-photo img{width:100%;aspect-ratio:996/1175;object-fit:cover}
+  .trial-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);align-self:start;width:100%;max-width:320px;margin-inline:auto}
+  .trial-photo img{width:100%;aspect-ratio:1/1;max-height:52svh;object-fit:cover;object-position:center 32%}
+  .trial-photo + .photo-credit{max-width:320px;margin-inline:auto}
   .trial-meta{
     display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;
   }
@@ -234,8 +236,9 @@
 
   /* ---------- trainer ---------- */
   .trainer-grid{display:grid;gap:32px}
-  .trainer-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
-  .trainer-photo img{width:100%;aspect-ratio:790/900;object-fit:cover;object-position:top}
+  .trainer-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);width:100%;max-width:320px;margin-inline:auto}
+  .trainer-photo img{width:100%;aspect-ratio:1/1;max-height:52svh;object-fit:cover;object-position:center 12%}
+  .trainer-photo + .photo-credit{max-width:320px;margin-inline:auto}
   .trainer-name{font-size:1.9rem;font-weight:900;margin:14px 0 0}
   .trainer-role{color:var(--accent);font-weight:700;margin:4px 0 0}
   .trainer-body p{color:var(--muted);margin:16px 0 0}
@@ -282,10 +285,10 @@
   .info-rows dd{margin:0;font-weight:500}
   .map-card{
     background:#fff;border-radius:16px;padding:12px;
-    max-width:760px;margin:30px auto 0;
+    max-width:640px;margin:26px auto 0;
     box-shadow:0 10px 28px rgba(0,0,0,.3);
   }
-  .map-card img{width:100%;height:auto;border-radius:8px}
+  .map-card img{width:100%;height:auto;max-height:min(46svh,380px);object-fit:contain;border-radius:8px}
   .price-card .btn{max-width:520px;margin:30px auto 0}
   .price-card .btn-note{margin-top:14px}
 
@@ -347,7 +350,7 @@
   /* ---------- desktop ---------- */
   @media (min-width:820px){
     .hero{padding:52px 0 72px}
-    .logo-card img{width:236px}
+    .logo-card img{width:184px}
     .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}
     .cta-row{grid-template-columns:auto;justify-items:start}
     .btn-note{text-align:left}
@@ -357,6 +360,8 @@
     .trial-grid{grid-template-columns:1.1fr .9fr;gap:48px}
     .trainer-grid{grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
     section{padding:76px 0}
+    .trial-photo,.trainer-photo{max-width:380px}
+    .trial-photo + .photo-credit,.trainer-photo + .photo-credit{max-width:380px}
     .sticky-cta .txt b{font-size:1.05rem}
   }
 </style>
