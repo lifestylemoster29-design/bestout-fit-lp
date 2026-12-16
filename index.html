@@ -147,6 +147,26 @@
   .trainer-body p strong{color:var(--white)}
   .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
   .tags li{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.92rem;font-weight:500;background:var(--bg-2)}
+  .career-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+  .career-stats div{
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:16px 8px;text-align:center;
+  }
+  .career-stats .label{display:block;color:var(--muted);font-size:.78rem;font-weight:700;line-height:1.5}
+  .career-stats .value{display:block;color:var(--accent);font-weight:900;font-size:1.35rem;line-height:1.4;margin-top:4px}
+  .career-stats .value.small{font-size:.95rem;padding-top:6px}
+  .trainer-subhead{font-size:1.08rem;font-weight:900;margin:30px 0 0}
+  .achievements{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+  .achievements li{
+    display:flex;gap:12px;align-items:flex-start;
+    background:var(--bg-2);border:1px solid var(--line);
+    border-radius:12px;padding:14px 16px;font-size:.97rem;font-weight:500;line-height:1.65;
+  }
+  .achievements .mark{color:var(--accent);font-weight:900;flex:none}
+  .support-line{
+    margin:28px 0 0;font-size:1.35rem;font-weight:900;line-height:1.5;
+  }
+  .support-line .hl{color:var(--accent)}
 
   /* ---------- price ---------- */
   .price-card{
@@ -384,16 +404,32 @@
     </div>
     <div class="trainer-body">
       <p class="sec-label">トレーナー紹介</p>
-      <h2 class="trainer-name">Power</h2>
-      <p class="trainer-role">阿佐ヶ谷 Best Out Fit フリーランス・パーソナルトレーナー</p>
+      <h2 class="trainer-name">大森 浩光</h2>
+      <p class="trainer-role">阿佐ヶ谷 Best Out Fit パーソナルトレーナー</p>
+      <div class="career-stats">
+        <div><span class="label">トレーニング歴</span><span class="value">29年</span></div>
+        <div><span class="label">トレーナー歴</span><span class="value">24年</span></div>
+        <div><span class="label">雑誌IRONMAN</span><span class="value small">2023年7月号掲載</span></div>
+      </div>
       <p>一番自信を持って指導できるのが<strong>ベンチプレス</strong>です。フォーム・軌道・補助種目・プログラムを見直して、記録が止まった中級者が次の重量へ進む組み立てをサポートしています。</p>
       <p>あわせて、<strong>30代・40代・50代の筋トレ指導</strong>も得意としています。仕事や家庭と両立しながら、無理なく続けられる頻度と量を一緒に決めていきます。</p>
-      <ul class="tags">
+      <h3 class="trainer-subhead">得意指導</h3>
+      <ul class="tags" style="margin-top:14px">
+        <li>ウエイトトレーニングスキルアップ</li>
+        <li>筋肥大・筋力アップ</li>
+        <li>ダイエット</li>
         <li>ベンチプレス指導</li>
-        <li>記録が停滞した中級者</li>
         <li>30〜50代の筋トレ</li>
-        <li>ボディメイク</li>
       </ul>
+      <h3 class="trainer-subhead">コンテスト・競技実績</h3>
+      <ul class="achievements">
+        <li><span class="mark">★</span>2022・2023年 GOLD'S GYM JAPAN cup メンズフィジーク マスターズ 準優勝</li>
+        <li><span class="mark">★</span>2017年 JBBF ALL JAPAN メンズフィジーク選手権 168cm以下級 9位入賞</li>
+        <li><span class="mark">★</span>2022年 第一回東京パワーリフティング ベンチプレス新人戦 最優秀選手賞</li>
+        <li><span class="mark">★</span>第19回東京ベンチプレス秋季大会 M1 66kg級 チャンピオン</li>
+        <li><span class="mark">★</span>第24回ジャパンクラシックベンチプレス選手権 66kg M1 日本4位</li>
+      </ul>
+      <p class="support-line"><span class="hl">目標達成</span>を徹底サポート！</p>
     </div>
   </div>
 </section>
